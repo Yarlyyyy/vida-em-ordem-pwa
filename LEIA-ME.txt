@@ -1,0 +1,15 @@
+VIDA EM ORDEM — PWA
+
+Arquivos: index.html, manifest.json, sw.js, pasta icons/ e pasta fonts/.
+Todos ficam juntos na raiz do repositório.
+
+Como publicar no GitHub Pages:
+1. Suba todos os arquivos e pastas para o repositório (branch main).
+2. Settings > Pages > Deploy from a branch > main / (root).
+3. Abra o endereço https://SEU-USUARIO.github.io/SEU-REPOSITORIO/ no celular.
+4. Instale: menu do navegador > Instalar app / Adicionar à tela inicial.
+
+O Service Worker só funciona em https (o GitHub Pages já é) ou em localhost.
+Depois da primeira visita online, o app abre sem internet.
+Dados: salvos no aparelho (localStorage, com cópia em IndexedDB). Use o botão de backup (⇅) de vez em quando.
+Ao mudar qualquer arquivo, o sw.js muda de versão sozinho se você regerar o build; se editar à mão, troque o nome em const V.
